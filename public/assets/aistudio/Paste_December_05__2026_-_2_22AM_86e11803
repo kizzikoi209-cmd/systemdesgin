@@ -1,0 +1,1392 @@
+# GERMIN8 SPICe+ – COMPLETE END-TO-END SYSTEM DESIGN & LIVE PROCESS STUDIO
+
+## PROJECT OBJECTIVE
+
+Upgrade the existing Germin8 System Design Studio into a complete interactive system-design and process-visualization platform for Germin8's SPICe+ company incorporation automation.
+
+I want to visually demonstrate how the entire Germin8 system works from beginning to end.
+
+The demonstration must include BOTH:
+
+1. What the user does in the Germin8 dashboard and customer communication channels.
+2. What happens internally in the Germin8 backend, APIs, automation engine, AI processing, database and MCA field mapping.
+
+The dashboard is an important part of the story. Do not omit it.
+
+When someone clicks Add Client in the dashboard, show what happens behind the scenes.
+
+When WhatsApp collects an answer, show how the backend identifies the field and saves it.
+
+When a document is uploaded, show how OCR extracts information and maps it to MCA fields.
+
+When the CA approves information, show how the application status and database change.
+
+The final experience must teach both non-technical people and developers how Germin8 works.
+
+IMPORTANT SCOPE:
+Only SPICe+ Part A, SPICe+ Part B and their supporting Germin8 backend.
+
+Do not include AOC-4, ADT-1, Tally Migration or other unrelated services.
+
+==================================================
+1. MAIN WEBSITE STRUCTURE
+==================================================
+
+Create these navigation sections:
+
+A. COMPLETE SYSTEM JOURNEY
+
+01. Overall Germin8 Process
+
+B. DASHBOARD AND CUSTOMER JOURNEY
+
+02. CA Login & Add Client
+03. Client & Application Management
+04. WhatsApp Automation
+05. Customer Data Collection
+06. Document Upload & Management
+
+C. AI AND DATA PROCESSING
+
+07. AI Document Extraction
+08. MCA Field Mapping
+09. Data Validation
+10. PostgreSQL Database
+
+D. REVIEW AND MCA PROCESS
+
+11. Live CA Review Dashboard
+12. SPICe+ Part A
+13. SPICe+ Part B & Linked Forms
+14. MCA Portal & Final Result
+
+E. TECHNICAL BACKEND
+
+15. Germin8 Backend Architecture
+16. Custom Code vs n8n
+17. Live Workflow Execution
+18. Error Handling & Automatic Recovery
+19. Security & Privacy
+20. Audit History & Monitoring
+
+Every section must have its own independent interactive architecture canvas.
+
+The Overall Journey must link to all detailed sections.
+
+==================================================
+2. DESIGN PHILOSOPHY
+==================================================
+
+Build a professional system architecture and process storytelling website.
+
+It should look like a combination of:
+- A software architect's interactive system diagram.
+- A workflow execution visualization.
+- A simple business process teaching tool.
+
+Do not make it look like a normal SaaS marketing website.
+
+Do not make it look like a generic AI application.
+
+Visual style:
+- Premium enterprise.
+- Clean and minimal.
+- White or soft neutral background for the dashboard scenes.
+- Dark navy or charcoal architecture canvas.
+- Blue for backend and frontend.
+- Purple for API and workflow.
+- Cyan for document processing.
+- Green for completed operations.
+- Orange for pending human review.
+- Red for errors.
+
+Use proper architecture shapes:
+- User symbol.
+- Browser/frontend symbol.
+- Backend service.
+- API hexagon.
+- Webhook/event symbol.
+- Database cylinder.
+- Document symbol.
+- Object storage.
+- AI extraction service.
+- Workflow nodes.
+- Decision diamond.
+- Human approval symbol.
+- Error symbol.
+
+Use Lucide icons and SVG-based custom nodes.
+
+Keep text minimal inside the diagram.
+
+Use animations, icons, node labels and arrows to explain the system.
+
+==================================================
+3. CORE EXPERIENCE – DASHBOARD + BACKEND TOGETHER
+==================================================
+
+This is the most important design requirement.
+
+For every major process, display TWO synchronized views.
+
+LEFT SIDE – WHAT THE USER SEES
+
+Show the relevant Germin8 dashboard or interaction screen.
+
+Examples:
+- Login.
+- Add Client.
+- Create Application.
+- Client Profile.
+- Application Details.
+- WhatsApp Collection Status.
+- Document Management.
+- AI Extraction Results.
+- Field Mapping Status.
+- CA Review Dashboard.
+- Part A Preparation.
+- Part B Preparation.
+- MCA Status Tracking.
+
+RIGHT SIDE – WHAT HAPPENS BEHIND THE SCENES
+
+Show:
+- Frontend event.
+- API request.
+- Backend service.
+- Workflow engine.
+- External integration.
+- Database operation.
+- MCA field ID mapping.
+- Validation.
+- Status update.
+
+CONNECT BOTH VIEWS.
+
+For example:
+
+When the user clicks Save Client:
+
+LEFT:
+Dashboard Save Client button becomes active.
+
+RIGHT:
+Frontend → POST /api/clients → Backend → PostgreSQL INSERT → Response.
+
+Then show the dashboard updating with the new client.
+
+This must happen through synchronized animation.
+
+The dashboard screens are demonstration scenes inside the architecture teaching experience. They are not a separate production customer application.
+
+==================================================
+4. SECTION 01 – COMPLETE END-TO-END JOURNEY
+==================================================
+
+Create one overview diagram showing the entire process.
+
+Show these numbered stages:
+
+01. CA logs into Germin8.
+02. CA creates a new client.
+03. Germin8 creates a client record.
+04. CA creates a SPICe+ application.
+05. Germin8 generates an Application ID.
+06. Field Requirement Engine determines required MCA information.
+07. WhatsApp onboarding starts.
+08. Customer provides information.
+09. Customer uploads documents.
+10. AI processes documents.
+11. Extracted data is mapped to MCA fields.
+12. Validation checks the information.
+13. PostgreSQL stores the field values.
+14. Germin8 dashboard updates the application.
+15. CA reviews the collected information.
+16. CA approves or requests corrections.
+17. Part A information is prepared.
+18. Part A result is handled.
+19. Part B information is prepared.
+20. Applicable linked forms are prepared.
+21. Final human review occurs.
+22. Authorized person handles MCA portal actions.
+23. SRN and application status are recorded.
+24. Customer receives the final update.
+
+Show the stages as a clean connected workflow.
+
+Do not place all backend details in this overview.
+
+Clicking a stage should open its dedicated detailed architecture section.
+
+Add Happy Path and Exception Path animations.
+
+==================================================
+5. SECTION 02 – CA LOGIN AND ADD CLIENT
+==================================================
+
+Create a detailed synchronized dashboard and backend demonstration.
+
+DASHBOARD SCENE:
+
+Show a simplified but realistic Germin8 dashboard.
+
+Navigation:
+- Overview.
+- Clients.
+- Applications.
+- SPICe+.
+- Documents.
+- WhatsApp.
+- Review Queue.
+- Reports.
+
+Animate:
+
+CA Login
+→ Dashboard Opens
+→ Clients
+→ Add New Client
+→ Save Client.
+
+Show a realistic Add Client form with:
+
+- Client Name.
+- Phone Number.
+- Email.
+- Proposed Company Name.
+- Service Type.
+- Assigned Staff.
+- Notes.
+
+Use fictional sample information.
+
+Example:
+
+Client: Arun Kumar.
+Service: Private Limited Incorporation.
+
+When Save Client is clicked:
+
+BACKEND ARCHITECTURE:
+
+Germin8 Frontend
+→ Client Management API
+→ Authentication
+→ Tenant Authorization
+→ Client Service
+→ PostgreSQL.
+
+Show proposed endpoint:
+
+POST /api/clients
+
+DATABASE:
+
+INSERT clients
+INSERT assignments
+
+Then display:
+
+Client Created Successfully.
+
+Show the newly created client appearing in the dashboard.
+
+The API endpoint is a proposed example until verified against the actual backend.
+
+==================================================
+6. SECTION 03 – CREATE SPICe+ APPLICATION
+==================================================
+
+DASHBOARD SCENE:
+
+CA opens the client profile.
+
+Click:
+Create SPICe+ Application.
+
+Show application details:
+
+- Client.
+- Company Type.
+- Proposed Name.
+- Assigned CA.
+- Application Type.
+- Initial Status.
+
+When the application is created:
+
+BACKEND:
+
+Application API
+→ Application Management Service
+→ Field Requirement Engine
+→ Workflow Orchestrator
+→ PostgreSQL.
+
+Generate an example Application ID:
+
+SPC-2026-00125.
+
+Show this Application ID everywhere during the entire walkthrough.
+
+DATABASE:
+
+INSERT applications
+INSERT application_status
+INSERT workflow_runs
+
+Show the created application on the dashboard.
+
+==================================================
+7. SECTION 04 – FIELD REQUIREMENT ENGINE
+==================================================
+
+Create a separate technical architecture.
+
+Use the uploaded MCA files:
+
+mca-page-fields.json
+spice+partb.txt
+
+First parse and normalize their field definitions.
+
+Identify:
+- Part A field IDs.
+- Part B field IDs.
+- Field names.
+- Section names.
+- Field types.
+- Captured mandatory flags.
+- Captured visibility.
+- Dropdown options.
+- Repeating sections.
+- Upload fields.
+- Conditional fields.
+- System-only controls.
+
+Do not turn every captured UI component into a customer question.
+
+Separate:
+- Actual user-input fields.
+- Read-only fields.
+- Hidden fields.
+- Buttons.
+- Labels.
+- Layout components.
+- Repeating elements.
+- System controls.
+
+Create a field registry.
+
+Each field must have:
+- Official MCA field ID.
+- Germin8 internal field key.
+- Form code.
+- Section.
+- Label.
+- Input type.
+- Requirement metadata.
+- Conditional dependency.
+- Collection source.
+- Validation rules.
+- Source file reference.
+
+Generate an internal normalized field key for each field.
+
+Example:
+person.legal_name
+company.proposed_name
+company.business_activity
+company.registered_address
+
+Never invent official MCA IDs.
+
+Captured HTML component IDs must be preserved as source references, not treated as permanently stable business identifiers.
+
+Then demonstrate:
+
+Application Profile
+→ Company Type
+→ Conditional Rules
+→ Required Field Registry
+→ Existing Data Lookup
+→ Missing Field Identification
+→ Question Generation.
+
+The system should only ask for information that is missing or requires reconfirmation.
+
+==================================================
+8. SECTION 05 – WHATSAPP AUTOMATION
+==================================================
+
+DASHBOARD SCENE:
+
+Show the CA opening the WhatsApp section for the client.
+
+Display:
+- Customer contact.
+- Application ID.
+- Conversation status.
+- Bot status.
+- Pending questions.
+- Message history summary.
+- Human assignment.
+
+BACKEND ARCHITECTURE:
+
+Germin8 Backend
+→ WhatsApp Message Processor
+→ WhatsApp Business Platform
+→ Customer.
+
+Incoming:
+
+Customer Response
+→ WhatsApp Webhook
+→ Signature Verification
+→ Duplicate Event Check
+→ Customer Identification
+→ Application Identification
+→ Conversation State
+→ Question Engine.
+
+Outgoing:
+
+Workflow Engine
+→ WhatsApp Message Service
+→ WhatsApp API
+→ Customer.
+
+Show one animated example:
+
+Germin8:
+"What is your proposed company name?"
+
+Customer:
+"ABC Technologies Private Limited."
+
+Backend:
+Identify the active question.
+Map response to company.proposed_name.
+Validate response.
+Save the value.
+Update application status.
+Prepare next question.
+
+Show approved template messages and applicable WhatsApp service-window rules.
+
+Support:
+- Incoming messages.
+- Outgoing messages.
+- Template management.
+- Human takeover.
+- Delivery status.
+- Reminders.
+- Customer opt-out.
+- Failed message recovery.
+
+==================================================
+9. SECTION 06 – CUSTOMER DATA COLLECTION
+==================================================
+
+DASHBOARD SCENE:
+
+Show a collection progress summary.
+
+Example:
+
+Company Name: Collected.
+Business Activity: Collected.
+Director Information: Pending.
+Registered Address: Pending.
+Shareholder Details: Pending.
+Documents: Pending.
+
+Show two collection paths:
+
+PATH A:
+WhatsApp.
+
+PATH B:
+Secure Web Form.
+
+Both feed into the same Germin8 application.
+
+BACKEND:
+
+Customer Response
+→ Webhook / Form API
+→ Application Identification
+→ Active Question Identification
+→ Field Mapping
+→ Validation
+→ PostgreSQL.
+
+For every answer, save:
+- Application ID.
+- Internal field key.
+- Official MCA field reference.
+- Raw response.
+- Normalized value.
+- Source.
+- Timestamp.
+- Validation status.
+
+Use secure channels for sensitive information.
+
+Do not ask customers again for already verified information unnecessarily.
+
+==================================================
+10. SECTION 07 – DOCUMENT UPLOAD AND MANAGEMENT
+==================================================
+
+DASHBOARD SCENE:
+
+Show the CA opening the application's document section.
+
+Display:
+- Required documents.
+- Uploaded documents.
+- Missing documents.
+- Processing status.
+- Review status.
+
+Show a secure document collection link being sent to the customer.
+
+Customer uploads a set of documents.
+
+BACKEND:
+
+Secure Upload API
+→ File Type Validation
+→ Size Validation
+→ File Safety Check
+→ Object Storage
+→ Document Metadata Service
+→ PostgreSQL
+→ Processing Queue.
+
+Show original files stored separately from metadata.
+
+Create document records linked to:
+- Customer ID.
+- Application ID.
+- Person ID where applicable.
+- Document ID.
+
+==================================================
+11. SECTION 08 – AI DOCUMENT EXTRACTION
+==================================================
+
+Create a dedicated deep-dive architecture and synchronized animation.
+
+DASHBOARD SCENE:
+
+Show the CA selecting a document in the document center.
+
+Display its processing status.
+
+BACKEND PIPELINE:
+
+Original PDF
+→ Object Storage
+→ Processing Queue
+→ Background Worker
+→ PDF Parser
+→ Page Renderer
+→ OCR
+→ AI Document Classification
+→ AI Field Extraction
+→ Structured JSON
+→ Data Normalization
+→ Validation
+→ MCA Field Mapping
+→ PostgreSQL.
+
+ANIMATION:
+
+1. Document arrives.
+2. Processing job is created.
+3. Worker receives the job.
+4. PDF parser identifies pages.
+5. OCR recognizes text.
+6. AI identifies fields.
+7. Structured output is generated.
+8. Extracted fields are matched to application data.
+9. Validation checks are performed.
+10. Results are stored.
+11. Dashboard displays extraction results.
+
+Use synthetic examples with masked identity values.
+
+For example:
+
+Extracted name.
+Date of birth.
+Father's name.
+Masked PAN.
+
+Show:
+- Original document reference.
+- Extracted text.
+- Identified field.
+- Structured value.
+- Confidence status.
+- Validation status.
+- MCA target field.
+
+Do not pretend that AI confidence guarantees accuracy.
+
+==================================================
+12. SECTION 09 – EXTRACTION FAILURE AND RECOVERY
+==================================================
+
+Create separate visual scenarios.
+
+SCENARIO A:
+Unsupported document.
+
+Output:
+UNSUPPORTED_FILE.
+
+Recovery:
+Ask customer to upload supported format.
+
+SCENARIO B:
+Unreadable document.
+
+Output:
+OCR_FAILED.
+
+Recovery:
+Retry safely or request clearer document.
+
+SCENARIO C:
+Partial extraction.
+
+Output:
+PARTIAL_EXTRACTION.
+
+Recovery:
+Keep extracted fields.
+Mark missing fields.
+Send missing information for correction.
+
+SCENARIO D:
+Low confidence.
+
+Output:
+NEEDS_REVIEW.
+
+Recovery:
+Route to CA.
+
+SCENARIO E:
+Data mismatch.
+
+Output:
+DATA_MISMATCH.
+
+Recovery:
+Compare documents and request correction.
+
+SCENARIO F:
+AI provider timeout.
+
+Output:
+AI_PROVIDER_TIMEOUT.
+
+Recovery:
+Bounded retry with backoff or manual processing.
+
+SCENARIO G:
+PostgreSQL write failure.
+
+Output:
+DATABASE_WRITE_FAILED.
+
+Recovery:
+Do not mark data saved.
+Rollback where appropriate.
+Retry idempotently.
+Raise an alert after the retry limit.
+
+Show error code, reason, retry count and next action.
+
+Never silently discard information or overwrite previously verified data.
+
+==================================================
+13. SECTION 10 – MCA FIELD MAPPING
+==================================================
+
+This section is essential.
+
+Show how each customer fact reaches the exact MCA field.
+
+Example:
+
+Customer sends director information.
+
+Document extraction produces:
+person.legal_name.
+
+The Field Mapping Engine resolves:
+SPICe+ Part B.
+Applicable director or subscriber section.
+Exact official MCA field ID from the registry.
+
+Then:
+
+Extracted Value
+→ Internal Field Key
+→ MCA Field Registry
+→ Official MCA Field Reference
+→ Application Field Record
+→ Database.
+
+Show this information on selection:
+
+- Application ID.
+- Form code.
+- MCA field ID.
+- Field label.
+- Internal key.
+- Value.
+- Source document.
+- Validation.
+- Review status.
+
+Reuse one verified fact in other applicable fields where appropriate, but maintain independent field-level mapping records.
+
+Show missing mappings as developer review items.
+
+Never route an unknown field to an arbitrary MCA ID.
+
+==================================================
+14. SECTION 11 – DATABASE AND LIVE DASHBOARD UPDATE
+==================================================
+
+Create a PostgreSQL architecture diagram.
+
+Show logical entities:
+
+clients
+applications
+mca_field_registry
+application_field_values
+documents
+document_extractions
+extracted_fields
+field_mappings
+validation_results
+workflow_runs
+workflow_steps
+workflow_events
+review_tasks
+review_actions
+whatsapp_messages
+audit_logs.
+
+These are proposed logical structures, not verified production schema names.
+
+Show database operations:
+
+INSERT.
+SELECT.
+UPDATE.
+VERSION.
+
+When a field is saved:
+
+1. Highlight the application record.
+2. Highlight the field record.
+3. Display its MCA reference.
+4. Show the source.
+5. Show validation status.
+6. Show the database write.
+7. Update the dashboard progress.
+
+Show how the backend retrieves information for the CA dashboard.
+
+The frontend must never directly access PostgreSQL.
+
+==================================================
+15. SECTION 12 – LIVE CA REVIEW DASHBOARD
+==================================================
+
+This must be another synchronized dashboard and system architecture scene.
+
+DASHBOARD SCENE:
+
+CA opens:
+
+Applications
+→ Review Queue
+→ SPC-2026-00125.
+
+Show these review categories:
+
+- Customer Details.
+- Company Information.
+- Directors.
+- Subscribers.
+- Shareholders.
+- Documents.
+- AI Extraction.
+- MCA Field Mapping.
+- Validation Results.
+
+Show an example field:
+
+Director Name.
+
+Source:
+Uploaded document.
+
+Extracted:
+ARUN KUMAR.
+
+Validation:
+Passed.
+
+Review:
+Pending.
+
+CA actions:
+
+APPROVE.
+REQUEST CORRECTION.
+REJECT EXTRACTION.
+REQUEST NEW DOCUMENT.
+
+BACKEND:
+
+Review Dashboard
+→ Application Query API
+→ PostgreSQL.
+ 
+When the CA approves:
+
+Review API
+→ Reviewer Identity Verification
+→ Review Service
+→ Application Workflow
+→ PostgreSQL UPDATE
+→ Audit Log
+→ Dashboard Status Update.
+
+When the CA requests correction:
+
+Review Service
+→ Correction Event
+→ WhatsApp Workflow
+→ Customer
+→ New Response
+→ Field Validation
+→ Database Version Update
+→ CA Review Again.
+
+Preserve previous values and review history.
+
+==================================================
+16. SECTION 13 – SPICe+ PART A
+==================================================
+
+Create a dedicated Part A architecture.
+
+Show a dashboard view of Part A readiness.
+
+Display field completion statuses.
+
+Use actual captured MCA Part A fields from the uploaded source file.
+
+Include the captured information groups such as:
+- Company classification.
+- Company category and sub-category.
+- Proposed company names.
+- Business activity.
+- Industry sub-class.
+- NIC codes.
+- Relevant declarations and attachments.
+
+Workflow:
+
+Required Fields
+→ Missing Information
+→ Customer / CA Collection
+→ Name Checker
+→ Company Database Lookup
+→ Trademark Lookup
+→ NIC Mapping
+→ Validation
+→ Human Review
+→ Part A Preparation.
+
+Show:
+
+Primary NIC Code.
+Other selected NIC codes.
+
+Include the rule in your capture that the NIC entry marked Check is the primary code.
+
+Distinguish name suggestion/checking from official MCA approval.
+
+Show approved and rejected paths.
+
+==================================================
+17. SECTION 14 – SPICe+ PART B
+==================================================
+
+Create a dedicated Part B architecture.
+
+Show a Part B readiness dashboard.
+
+Use the actual captured Part B structure.
+
+Include appropriate groups:
+
+- Company Structure.
+- Capital Structure.
+- Company Address.
+- First Subscriber and Director Counts.
+- Non-Individual Subscribers.
+- Individual Subscribers.
+- Subscriber-cum-Directors.
+- Directors.
+- OPC Nominee where applicable.
+- Stamp Duty.
+- PAN and TAN Information.
+- Declarations.
+- Attachments.
+
+For each section show:
+- Total relevant fields.
+- Collected fields.
+- Validated fields.
+- Pending fields.
+- Fields needing review.
+- Fields ready for MCA mapping.
+
+Use conditional rules for subscriber types, DIN status and applicable company categories.
+
+Do not treat every section as applicable to every company.
+
+Show Part B generation as a field-mapping and validation process.
+
+==================================================
+18. SECTION 15 – LINKED FORMS AND ATTACHMENTS
+==================================================
+
+Show applicable linked forms:
+
+- INC-33.
+- INC-34.
+- INC-9.
+- INC-35.
+- INC-3 when applicable.
+- URC-1 when applicable.
+- Other applicable supporting documents.
+
+Show conditional applicability.
+
+Show attachment mapping separately.
+
+Keep original documents in secure storage.
+
+Prepare the required attachment references for the appropriate MCA slots.
+
+Do not merge unrelated documents blindly.
+
+Show final human verification before portal actions.
+
+==================================================
+19. SECTION 16 – MCA PORTAL AND FINAL RESULT
+==================================================
+
+Show:
+
+Germin8 Form Preparation
+→ Final CA Review
+→ Authorized Human Operator
+→ MCA Official Portal
+→ Manual OTP
+→ Manual CAPTCHA
+→ Final Verification
+→ Authorized Submission
+→ SRN / Status
+→ Approval or Resubmission.
+
+Show the dashboard updating the application status.
+
+Show customer notification through WhatsApp.
+
+Do not claim unsupported MCA API functionality or bypass portal security controls.
+
+==================================================
+20. SECTION 17 – CUSTOM CODE VS N8N
+==================================================
+
+Create a comparison mode for every automation workflow.
+
+CUSTOM CODE:
+
+Germin8 Frontend
+→ Backend API
+→ Internal Business Logic
+→ PostgreSQL / External Services.
+
+N8N:
+
+Germin8 Backend
+→ Webhook
+→ n8n Workflow
+→ Germin8 API
+→ PostgreSQL / External Services.
+
+Show that both methods use:
+- Same Application ID.
+- Same MCA field registry.
+- Same business rules.
+- Same validation.
+- Same database.
+- Same workflow history.
+
+Germin8 backend remains the source of truth.
+
+==================================================
+21. SECTION 18 – LIVE PROCESS EXECUTION
+==================================================
+
+Create the main live process monitor.
+
+For an individual application, show:
+
+Application ID.
+Current stage.
+Active component.
+Current MCA field.
+Workflow progress.
+Last event.
+Error count.
+Pending human actions.
+
+Node statuses:
+
+IDLE.
+QUEUED.
+RUNNING.
+WAITING_FOR_CUSTOMER.
+SUCCEEDED.
+NEEDS_REVIEW.
+RETRYING.
+FAILED.
+BLOCKED.
+SKIPPED.
+
+Show:
+- Active node.
+- Travelling data indicator.
+- Connection label.
+- Start time.
+- Duration.
+- Attempt number.
+- Input.
+- Output.
+- Next step.
+
+Use a backend event stream through Server-Sent Events or WebSockets in the proposed implementation.
+
+PostgreSQL remains the persistent source for stored records.
+
+The demonstration should use deterministic simulated events, clearly labelled DEMO MODE, until a real backend is connected.
+
+==================================================
+22. SECTION 19 – DASHBOARD AND LIVE PROCESS SYNCHRONIZATION
+==================================================
+
+This is essential.
+
+Whenever an architecture step executes, update the related dashboard scene.
+
+Examples:
+
+When a client is created:
+The dashboard shows the client.
+
+When WhatsApp collects an answer:
+The application progress updates.
+
+When a document is uploaded:
+The document center updates.
+
+When OCR completes:
+The extraction result becomes visible.
+
+When the field is saved:
+The MCA field readiness status changes.
+
+When CA approves:
+The review status changes.
+
+When Part A is prepared:
+The Part A readiness indicator updates.
+
+When Part B is prepared:
+The Part B field completion indicator updates.
+
+When MCA status changes:
+The application timeline updates.
+
+Use the same sample Application ID throughout every dashboard scene and technical diagram.
+
+The dashboard and backend must never show contradictory states.
+
+==================================================
+23. SECTION 20 – SECURITY AND PRIVACY
+==================================================
+
+Show:
+- Authentication.
+- Authorization.
+- Role permissions.
+- Tenant isolation.
+- HTTPS.
+- Encryption.
+- Secure document storage.
+- Sensitive field masking.
+- API secrets.
+- Webhook verification.
+- Audit history.
+- Data retention.
+- Document access logs.
+
+Use secure collection channels for personal identity documents.
+
+Never display complete PAN or Aadhaar values in the demonstration.
+
+==================================================
+24. ANIMATION ENGINE
+==================================================
+
+Use React Flow and Motion.
+
+Each section gets its own independent animation sequence.
+
+Controls:
+
+Play.
+Pause.
+Previous.
+Next.
+Restart.
+Speed.
+Happy Path.
+Failure Path.
+Simple Mode.
+Technical Mode.
+
+Use smooth data movement.
+
+Animation:
+
+Dashboard action
+→ Frontend event
+→ API
+→ Backend
+→ Workflow
+→ Database
+→ Dashboard result.
+
+Use different colours for:
+- API requests.
+- Events.
+- File transfer.
+- Database operations.
+- Human review.
+- Error recovery.
+
+Animate only active connections.
+
+Keep animations smooth, controlled and readable.
+
+==================================================
+25. NODE DETAILS
+==================================================
+
+Clicking a node must display:
+
+Component name.
+Purpose.
+Input.
+Processing.
+Output.
+Connected components.
+API reference.
+MCA fields affected.
+Database operation.
+Current status.
+Error handling.
+
+For an MCA field show:
+
+Official MCA ID.
+Internal Germin8 key.
+Field label.
+Form.
+Section.
+Source.
+Value.
+Validation.
+Review status.
+
+Use short explanations by default.
+
+Expand technical details only when selected.
+
+==================================================
+26. TECHNICAL IMPLEMENTATION
+==================================================
+
+Use:
+
+React.
+TypeScript.
+@xyflow/react.
+Motion.
+Lucide React.
+SVG custom shapes.
+Reusable animated edges.
+PostgreSQL as proposed data storage.
+WebSocket or SSE for live event display.
+
+Create modular components.
+
+Keep separate configurations for:
+- Dashboard scenes.
+- Architecture diagrams.
+- MCA field registry.
+- Field mapping.
+- Workflow definitions.
+- Animation sequences.
+- Error scenarios.
+
+Do not mix business data with visual animation code.
+
+Use typed interfaces and reusable architecture nodes.
+
+Do not connect to actual customer data or production systems in the demonstration.
+
+Clearly label:
+EXISTING AND VERIFIED.
+PROPOSED.
+NEEDS CONFIRMATION.
+SIMULATED DEMO.
+FUTURE.
+
+==================================================
+27. FINAL IMPLEMENTATION ORDER
+==================================================
+
+PHASE 1:
+Inspect existing project and uploaded MCA field files.
+
+PHASE 2:
+Build the normalized Part A and Part B field registry.
+
+PHASE 3:
+Build the overall client-to-incorporation workflow.
+
+PHASE 4:
+Implement dashboard scenes and synchronized backend architecture.
+
+PHASE 5:
+Implement client and application creation.
+
+PHASE 6:
+Implement WhatsApp collection workflow.
+
+PHASE 7:
+Implement document upload and AI extraction.
+
+PHASE 8:
+Implement field mapping and PostgreSQL visualization.
+
+PHASE 9:
+Implement live CA review and approval.
+
+PHASE 10:
+Implement Part A and Part B readiness workflows.
+
+PHASE 11:
+Implement live execution monitoring and recovery.
+
+PHASE 12:
+Implement security, audit and documentation.
+
+PHASE 13:
+Test complete happy path and failure path.
+
+Do not only build the frontend design.
+
+Implement real working interactions in the demonstration using deterministic sample data.
+
+==================================================
+28. FINAL ACCEPTANCE CRITERIA
+==================================================
+
+The finished website must allow a manager to watch this complete story:
+
+1. CA logs in.
+2. CA adds a client.
+3. Germin8 creates a client record.
+4. CA starts SPICe+ application.
+5. Application ID is generated.
+6. MCA fields are loaded.
+7. Required missing fields are identified.
+8. WhatsApp contacts the customer.
+9. Customer responds.
+10. The response is mapped to the correct MCA field.
+11. The value is saved with its ID and source.
+12. Customer uploads documents.
+13. AI reads those documents.
+14. Structured values are extracted.
+15. Errors and low-confidence values are identified.
+16. Recovery is attempted when safe.
+17. Results are stored in PostgreSQL.
+18. Germin8 dashboard updates.
+19. CA reviews the information.
+20. CA approves or requests correction.
+21. Part A readiness is updated.
+22. Part A is prepared and its result is handled.
+23. Part B information is collected.
+24. Conditional fields are processed.
+25. Linked forms and attachments are prepared.
+26. Human reviewer checks everything.
+27. Authorized person handles MCA portal actions.
+28. Germin8 updates application status.
+29. Customer receives the result.
+
+At every stage, show both:
+
+WHAT THE USER SEES.
+
+AND
+
+WHAT HAPPENS INSIDE GERMIN8.
+
+The final product must be a complete interactive system-design and teaching platform.
+
+The central principle:
+
+DASHBOARD ACTION
+→ API REQUEST
+→ BACKEND PROCESSING
+→ DATA COLLECTION
+→ FIELD MAPPING
+→ DATABASE
+→ VALIDATION
+→ HUMAN REVIEW
+→ MCA FORM PREPARATION
+→ FINAL RESULT.
+
+Make it simple enough for a new CA employee to understand and detailed enough for a developer to implement.

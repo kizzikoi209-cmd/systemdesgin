@@ -1,0 +1,168 @@
+@import "tailwindcss";
+@import "@xyflow/react/dist/style.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Clean React Flow overrides for light/dark studio look */
+.react-flow__attribution {
+  display: none;
+}
+
+.react-flow__controls {
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid rgb(226 232 240);
+}
+
+.dark .react-flow__controls {
+  border-color: #27272A;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.65);
+}
+
+.react-flow__controls-button {
+  background-color: #ffffff;
+  color: #334155;
+  border-bottom-color: #e2e8f0;
+}
+
+.react-flow__controls-button:hover {
+  background-color: #f8fafc;
+}
+
+.dark .react-flow__controls-button {
+  background-color: #0B0B0D;
+  color: #d4d4d8;
+  border-bottom-color: #27272A;
+}
+
+.dark .react-flow__controls-button:hover {
+  background-color: #18181B;
+}
+
+.react-flow__controls-button svg {
+  fill: currentColor;
+}
+
+.react-flow__minimap {
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid rgb(226 232 240);
+}
+
+.dark .react-flow__minimap {
+  border-color: rgb(30 41 59);
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.55);
+}
+
+@keyframes flowDash {
+  from {
+    stroke-dashoffset: 28;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes flowDashSlow {
+  from {
+    stroke-dashoffset: 24;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes nodeHaloPulse {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.018);
+  }
+}
+
+@keyframes nodeProgressShimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(220%);
+  }
+}
+
+@keyframes shapePerimeter {
+  from {
+    stroke-dashoffset: 100;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.edge-flow-active {
+  animation: flowDash 0.72s linear infinite;
+}
+
+.edge-flow-traversed {
+  animation: flowDashSlow 1.9s linear infinite;
+}
+
+.node-active-halo {
+  animation: nodeHaloPulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.shape-perimeter-trace {
+  animation: shapePerimeter 2.2s linear infinite;
+}
+
+.node-active-shimmer {
+  animation: nodeProgressShimmer 1.4s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .edge-flow-active,
+  .edge-flow-traversed,
+  .node-active-halo,
+  .shape-perimeter-trace,
+  .node-active-shimmer {
+    animation: none;
+  }
+}

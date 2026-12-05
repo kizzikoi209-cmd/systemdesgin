@@ -1,0 +1,8 @@
+{
+  "name": "Germin8 SPICe+ System Design Studio",
+  "description": "Interactive technical system architecture and learning studio for Germin8's SPICe+ company incorporation automation platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
